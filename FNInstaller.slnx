@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Fortnite.Builds.Chunker/Fortnite.Builds.Chunker.vcxproj" Id="f0f526e0-c25e-4ec9-aec8-9ccba2b9f9ba" />
+  <Project Path="FNInstaller/FNInstaller.vcxproj" Id="04ecfebf-f1a3-4c42-8382-09eb0f7d22f6" />
+</Solution>
