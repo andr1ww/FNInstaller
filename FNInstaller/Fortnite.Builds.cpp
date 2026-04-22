@@ -143,7 +143,7 @@ void FormatETA(char* buf, size_t sz, float seconds)
 std::vector<VersionInfo> FetchVersions()
 {
     size_t size = 0;
-    auto data = DownloadToBuffer("http://cdn2.andr1ww.dev/versions.json", &size);
+    auto data = DownloadToBuffer("https://cdn2.andr1ww.dev/versions.json", &size);
 
     if (!data) return {};
 
